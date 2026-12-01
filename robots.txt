@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://amararestaurant.github.io/sitemap.xml
